@@ -1,0 +1,467 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01D4449852D901B4636D5296 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4BE715DF42A85D507138446 /* CalendarView.swift */; };
+		0491A35ECDEC507736199290 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4AD105AD6D8985D66C2BE90 /* HomeView.swift */; };
+		127F31D74C7DD4AB186AAE0A /* HapticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CEF662207EB2789D720E5F8 /* HapticsManager.swift */; };
+		17812D0C09C3DEA4D9AFCA4F /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E97D9CE4616BD6125273F5C3 /* SoundManager.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E2D3C4B5A69708192837AF /* NotificationManager.swift */; };
+		207E09A52C04755BB994D4BB /* Streak.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DD7E7F192A30756AED62DE3 /* Streak.swift */; };
+		247CB68A01B54325F96E0074 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E780BCAA81BD9C531BB51846 /* Assets.xcassets */; };
+		2A7276FF9B269FE60A519B6A /* TabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB1C99FCA19BE20A43EC1F09 /* TabBar.swift */; };
+		5EBBB2010A9CE108A8BBB3CD /* VentAndBurnApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E6A5849C63F5732198AD86 /* VentAndBurnApp.swift */; };
+		68F73B62C0AD8F4CAC9F567F /* VentSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BFA8578B1E6701AF3E89735 /* VentSession.swift */; };
+		960CFC0E122684D7D007FE8B /* AudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCE72D2B369CFAB0947F133B /* AudioRecorder.swift */; };
+		9B598EA285D7A2D1707F62E6 /* Mood.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F87A0A9631C4C5FC2E5005C /* Mood.swift */; };
+		9BFB4313CD8D16DDE9883B2D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63024FF9D96493137232821 /* SettingsView.swift */; };
+		D7BC87809834499C9C5FF39E /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8F1DBDB0DBF12E335A2097A /* InsightsView.swift */; };
+		DDF5A8B01F51FFD2F4833573 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3DA0C70EABB020FD3581316 /* Colors.swift */; };
+		E8BCEDED1B654E93D33012AD /* ArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F6F0C513C77D0192DB88F2D /* ArchiveView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		17E6A5849C63F5732198AD86 /* VentAndBurnApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VentAndBurnApp.swift; sourceTree = "<group>"; };
+		2BFA8578B1E6701AF3E89735 /* VentSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VentSession.swift; sourceTree = "<group>"; };
+		2CEF662207EB2789D720E5F8 /* HapticsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsManager.swift; sourceTree = "<group>"; };
+		2F87A0A9631C4C5FC2E5005C /* Mood.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mood.swift; sourceTree = "<group>"; };
+		4DD7E7F192A30756AED62DE3 /* Streak.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Streak.swift; sourceTree = "<group>"; };
+		5F6F0C513C77D0192DB88F2D /* ArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveView.swift; sourceTree = "<group>"; };
+		AB1C99FCA19BE20A43EC1F09 /* TabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBar.swift; sourceTree = "<group>"; };
+		DCE72D2B369CFAB0947F133B /* AudioRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecorder.swift; sourceTree = "<group>"; };
+		E3DA0C70EABB020FD3581316 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		E4AD105AD6D8985D66C2BE90 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		E4BE715DF42A85D507138446 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		E63024FF9D96493137232821 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E780BCAA81BD9C531BB51846 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E97D9CE4616BD6125273F5C3 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		F1E2D3C4B5A69708192837AF /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		EAAF1EA9BC836CE4BC04EA0D /* VentAndBurn.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VentAndBurn.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F8F1DBDB0DBF12E335A2097A /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		025900E2F547D6063C90FA95 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2F87A0A9631C4C5FC2E5005C /* Mood.swift */,
+				4DD7E7F192A30756AED62DE3 /* Streak.swift */,
+				2BFA8578B1E6701AF3E89735 /* VentSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		086713CAAF688FE83161253A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DCE72D2B369CFAB0947F133B /* AudioRecorder.swift */,
+				2CEF662207EB2789D720E5F8 /* HapticsManager.swift */,
+				F1E2D3C4B5A69708192837AF /* NotificationManager.swift */,
+				E97D9CE4616BD6125273F5C3 /* SoundManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1044ED733CE6BA8164108FDC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				956B56B0271EE320F65EC435 /* Archive */,
+				CCAE223DAD9A457FAD479E78 /* Calendar */,
+				185DD5B5460270635F6755E0 /* Home */,
+				7BBF252E3B8D815AB9982421 /* Insights */,
+				78DFBB51046EE47BE9927161 /* Settings */,
+				33D317600261DD688B6752D6 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		17274E99CFA86250925DC5EB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EAAF1EA9BC836CE4BC04EA0D /* VentAndBurn.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		185DD5B5460270635F6755E0 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				E4AD105AD6D8985D66C2BE90 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		3209B23165C18103663ED021 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				17E6A5849C63F5732198AD86 /* VentAndBurnApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		33D317600261DD688B6752D6 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AB1C99FCA19BE20A43EC1F09 /* TabBar.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6BB694C1CB3E646D38B503AB = {
+			isa = PBXGroup;
+			children = (
+				3209B23165C18103663ED021 /* App */,
+				025900E2F547D6063C90FA95 /* Models */,
+				ECE58A78C33DBB714C12379A /* Resources */,
+				086713CAAF688FE83161253A /* Services */,
+				E4F3891052D93519A741AFAD /* Utilities */,
+				1044ED733CE6BA8164108FDC /* Views */,
+				17274E99CFA86250925DC5EB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		78DFBB51046EE47BE9927161 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E63024FF9D96493137232821 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		7BBF252E3B8D815AB9982421 /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				F8F1DBDB0DBF12E335A2097A /* InsightsView.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		956B56B0271EE320F65EC435 /* Archive */ = {
+			isa = PBXGroup;
+			children = (
+				5F6F0C513C77D0192DB88F2D /* ArchiveView.swift */,
+			);
+			path = Archive;
+			sourceTree = "<group>";
+		};
+		CCAE223DAD9A457FAD479E78 /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				E4BE715DF42A85D507138446 /* CalendarView.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		E4F3891052D93519A741AFAD /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				E3DA0C70EABB020FD3581316 /* Colors.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		ECE58A78C33DBB714C12379A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E780BCAA81BD9C531BB51846 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C79A61C65C4EABE71FD486A4 /* VentAndBurn */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FDC495BC0854D507E2ED3863 /* Build configuration list for PBXNativeTarget "VentAndBurn" */;
+			buildPhases = (
+				9121502E9FA375171E0FEFC1 /* Sources */,
+				285BB47655357D83E442D45F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VentAndBurn;
+			packageProductDependencies = (
+			);
+			productName = VentAndBurn;
+			productReference = EAAF1EA9BC836CE4BC04EA0D /* VentAndBurn.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		88F98664CA4651AC78B339D5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C79A61C65C4EABE71FD486A4 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 46A949EBCB9B9B985DC6AA03 /* Build configuration list for PBXProject "VentAndBurn" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6BB694C1CB3E646D38B503AB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C79A61C65C4EABE71FD486A4 /* VentAndBurn */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		285BB47655357D83E442D45F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				247CB68A01B54325F96E0074 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9121502E9FA375171E0FEFC1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8BCEDED1B654E93D33012AD /* ArchiveView.swift in Sources */,
+				960CFC0E122684D7D007FE8B /* AudioRecorder.swift in Sources */,
+				01D4449852D901B4636D5296 /* CalendarView.swift in Sources */,
+				DDF5A8B01F51FFD2F4833573 /* Colors.swift in Sources */,
+				127F31D74C7DD4AB186AAE0A /* HapticsManager.swift in Sources */,
+				0491A35ECDEC507736199290 /* HomeView.swift in Sources */,
+				D7BC87809834499C9C5FF39E /* InsightsView.swift in Sources */,
+				9B598EA285D7A2D1707F62E6 /* Mood.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* NotificationManager.swift in Sources */,
+				9BFB4313CD8D16DDE9883B2D /* SettingsView.swift in Sources */,
+				17812D0C09C3DEA4D9AFCA4F /* SoundManager.swift in Sources */,
+				207E09A52C04755BB994D4BB /* Streak.swift in Sources */,
+				2A7276FF9B269FE60A519B6A /* TabBar.swift in Sources */,
+				5EBBB2010A9CE108A8BBB3CD /* VentAndBurnApp.swift in Sources */,
+				68F73B62C0AD8F4CAC9F567F /* VentSession.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		015CCBAAD7D09D77A3EEB5F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Vent & Burn needs microphone access to record your venting sessions.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Vent & Burn uses speech recognition to transcribe your sessions for insights.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		7F5DD5F0EB57F98B7866C929 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Vent & Burn";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bravioai.ventandburn;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DA24871A796FE5C4564C3419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Vent & Burn";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bravioai.ventandburn;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EE4D7DB93BE738CF775BFE3E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Vent & Burn needs microphone access to record your venting sessions.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Vent & Burn uses speech recognition to transcribe your sessions for insights.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		46A949EBCB9B9B985DC6AA03 /* Build configuration list for PBXProject "VentAndBurn" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE4D7DB93BE738CF775BFE3E /* Debug */,
+				015CCBAAD7D09D77A3EEB5F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FDC495BC0854D507E2ED3863 /* Build configuration list for PBXNativeTarget "VentAndBurn" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA24871A796FE5C4564C3419 /* Debug */,
+				7F5DD5F0EB57F98B7866C929 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 88F98664CA4651AC78B339D5 /* Project object */;
+}

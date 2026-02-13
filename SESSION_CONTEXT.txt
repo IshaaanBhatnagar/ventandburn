@@ -1,0 +1,87 @@
+VENT AND BURN - SESSION CONTEXT
+================================
+Date: February 12-13, 2026
+
+PROJECT OVERVIEW
+----------------
+VentAndBurn is an iOS app for mental health venting. Users can write out their frustrations and "burn" them away. The app has a fireplace/ember theme with a red amoeba blob as the visual hero element.
+
+WHAT WE ACCOMPLISHED THIS SESSION
+---------------------------------
+
+1. MOOD SELECTOR REDESIGN
+   - Redesigned MoodSelectorView with warm ember aesthetic
+   - Changed mood orbs to amoeba-shaped blobs scattered randomly across the screen
+   - Added staggered animations and glow effects
+   - File: /Views/Home/HomeView.swift
+
+2. BUDDHA ICON
+   - Replaced fire icon with a meditation figure icon in the mood selector header
+   - Created BuddhaIcon component (simple line-art meditation figure)
+   - File: /Views/Home/HomeView.swift
+
+3. NOTIFICATION MANAGER (Badge/Red Dot Functionality)
+   - Created NotificationManager.swift for handling:
+     - Push notification permissions
+     - App badge count management
+     - Missed reminder tracking
+     - Daily reminder scheduling
+   - File: /Services/NotificationManager.swift
+   - Had to manually add to project.pbxproj
+
+4. APP ICON - FINAL VERSION
+   - After many iterations, settled on an angry flame face icon
+   - Source: /Users/ishaanbhatnagar/Downloads/freepik__app_icon_-_for_an_app_called_vent_and_burn_-.png
+   - Colorized with fire gradient (yellow-orange top to red-orange bottom)
+   - Dark background with the flame character having angry eyes and frowning mouth
+   - Location: /Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+
+APP ICON JOURNEY (for reference)
+--------------------------------
+- Started with attempts to recreate the HTML prototype's red amoeba blob
+- User wanted: irregular amoeba shape, random fire sparks, no black holes
+- Tried many approaches: minimal blob, fire drop, glowing ember, glass orb with fire, etc.
+- User provided inspiration image: fiery orb with blue/cyan and orange flames swirling
+- Tried burning rock with glowing cracks
+- Finally user found the angry flame face icon which worked perfectly
+- Added fire gradient coloring to the black & white icon
+
+KEY FILES
+---------
+- /App/VentAndBurnApp.swift - Main app entry, contains ContentView with tab navigation
+- /Views/Home/HomeView.swift - Home screen with mood selector, amoeba orbs, buddha icon
+- /Services/NotificationManager.swift - Badge and notification handling
+- /generate_app_icon.py - Python script for generating app icons (used PIL/Pillow)
+- /generate_icon_options.py - Script that generated 12 icon options in /icon_options/
+- /Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png - Current app icon
+
+BUILD COMMANDS
+--------------
+# Build the app:
+xcodebuild -scheme VentAndBurn -destination 'platform=iOS Simulator,name=iPhone 17 Pro' build
+
+# Install and launch on simulator:
+xcrun simctl install "iPhone 17 Pro" ~/Library/Developer/Xcode/DerivedData/VentAndBurn-eekztrcjuhxfhhfnryrmwuvvcafh/Build/Products/Debug-iphonesimulator/VentAndBurn.app
+xcrun simctl launch "iPhone 17 Pro" com.bravioai.ventandburn
+
+# Generate app icon:
+python3 generate_app_icon.py
+
+HTML PROTOTYPE REFERENCE
+------------------------
+The original amoeba styling from HTML prototype (/docs/home-screen.html):
+- background: radial-gradient(circle at 35% 35%, #E25555 0%, #C94444 40%, #A33 70%, #822 100%)
+- border-radius: 60% 40% 55% 45% / 55% 60% 40% 45%
+
+PENDING/FUTURE WORK
+-------------------
+- The app icon is now set (colored angry flame face)
+- NotificationManager is integrated for badge functionality
+- May need to test the reminder/badge functionality on a real device
+
+NOTES
+-----
+- App uses SwiftUI and SwiftData
+- Model container is set up for VentSession
+- Tab navigation: Home, Calendar, Archive, Insights, Settings
+- Dark color scheme is enforced (.preferredColorScheme(.dark))
